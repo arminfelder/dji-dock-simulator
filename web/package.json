@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@angular/build": "21.2.29",
-    "@angular/cli": "21.2.29",
+    "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "21.2.26",
     "@types/leaflet": "1.9.22",
     "typescript": "5.9.3"
