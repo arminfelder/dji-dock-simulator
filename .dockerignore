@@ -1,5 +1,6 @@
 out/
 build/
+cmake-build-*/
 .git/
 .idea/
 .claude/

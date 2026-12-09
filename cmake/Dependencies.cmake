@@ -233,6 +233,9 @@ CPMAddPackage(
     GITHUB_REPOSITORY Exiv2/exiv2
     GIT_TAG v0.28.9)
 add_dependencies(exiv2-xmp expat)
+# The xmpsdk reads EXPAT_INCLUDE_DIRS, which only FindEXPAT sets.
+# Without this line, the build uses the host /usr/include/expat.h, or fails if it is not there.
+target_include_directories(exiv2-xmp SYSTEM PRIVATE "${EXPAT_INCLUDE_DIR}")
 # Exiv2 writes exv_conf.h and exiv2lib_export.h to the top build directory.
 target_include_directories(exiv2lib SYSTEM INTERFACE "$<BUILD_INTERFACE:${CMAKE_BINARY_DIR}>")
 
